@@ -5,10 +5,24 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <header>
+            <div class="top" id="timer">0</div>
+            <div class="top" id="wpm">WPM: 0</div>
+            <div class="top" id="accuracy">Accuracy: 0%</div>
+        </header>
         <h1>Typing Test</h1>
         <h2>(At 3am)</h2>
+        <button id="start">Start</button>
+        <h3>Type the following text:</h3>
         <div>
-            
+            <p class="text" id="text">Technology changes how people work, learn, and talk every single day. <br>
+            Fast typing helps you save time and finish tasks without stress. <br>
+            Practice makes your fingers move smoothly across the keys. <br>
+            Try to focus on accuracy first, and your speed will grow naturally over time.</p>
         </div>
+        <textarea id="input" placeholder="Start typing here..." autofocus></textarea>
+        <input type="text" class="input">
+        
+        <script src="script.js"></script>
     </body>
 </html>
